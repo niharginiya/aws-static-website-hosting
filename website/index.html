@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nihar Giniya | Cloud Computing Intern</title>
+  <meta name="description" content="Portfolio of Nihar Giniya, hosted on Amazon S3 as a static website.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#home">Nihar Giniya</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>I build things that run in the cloud.</h1>
+      <p class="lead">Cloud computing intern at Codtech IT Solutions, learning AWS by shipping real projects.</p>
+
+      <!-- Live details filled in by script.js -->
+      <dl class="served" aria-label="How this page was delivered">
+        <div><dt>Served from</dt><dd id="host">…</dd></div>
+        <div><dt>Protocol</dt><dd id="proto">…</dd></div>
+        <div><dt>Loaded in</dt><dd id="loadtime">…</dd></div>
+      </dl>
+      <p class="note">This page is a static site stored in an Amazon S3 bucket. The three values above are read from your browser right now.</p>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I am working through four AWS projects: static hosting, a serverless API, auto-scaling EC2, and an IAM security audit. Each one lives in its own GitHub repository with screenshots and documentation.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul class="projects">
+        <li>
+          <h3>Static website hosting</h3>
+          <p>This site. S3 static hosting with a public-read bucket policy, optionally behind CloudFront.</p>
+          <span class="tag">S3</span><span class="tag">CloudFront</span>
+        </li>
+        <li>
+          <h3>Serverless API</h3>
+          <p>A to-do API built with Lambda, API Gateway and DynamoDB.</p>
+          <span class="tag">Lambda</span><span class="tag">API Gateway</span><span class="tag">DynamoDB</span>
+        </li>
+        <li>
+          <h3>Auto-scaling EC2</h3>
+          <p>Web servers behind a load balancer that add instances when CPU rises.</p>
+          <span class="tag">EC2</span><span class="tag">ALB</span><span class="tag">Auto Scaling</span>
+        </li>
+        <li>
+          <h3>IAM security audit</h3>
+          <p>Finding and fixing risky users, keys and policies in a test account.</p>
+          <span class="tag">IAM</span><span class="tag">Access Analyzer</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit">Send message</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hosted on Amazon S3. Built for the Codtech internship.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
